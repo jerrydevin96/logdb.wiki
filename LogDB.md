@@ -1,0 +1,1 @@
+LogDB is intended to be a rest api based centralized logging solution for distributed applications. The database will be developed to primarily suit Kubernetes deployments. The application is currently in ideation phase and the design will be updated in this wiki periodically.
